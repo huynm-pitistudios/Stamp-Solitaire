@@ -1,0 +1,482 @@
+{
+  "topics": [
+    {
+      "id": 0,
+      "nameEn": "LETTERS",
+      "nameVi": "thư",
+      "iconSprite": "Art/Emoji/topic_letters.png",
+      "hue": 210,
+      "cardShape": "l",
+      "words": [
+        {
+          "label": "PARIS",
+          "emojiSprite": "Art/Emoji/letters_paris.png",
+          "vi": "Paris, thủ đô nước Pháp",
+          "pos": "noun",
+          "definitionEn": "the capital city of France, on the River Seine"
+        },
+        {
+          "label": "ROMA",
+          "emojiSprite": "Art/Emoji/letters_roma.png",
+          "vi": "Rome, thủ đô nước Ý",
+          "pos": "noun",
+          "definitionEn": "the Italian name for Rome, the capital city of Italy"
+        },
+        {
+          "label": "NEW YORK",
+          "emojiSprite": "Art/Emoji/letters_new_york.png",
+          "vi": "New York, thành phố lớn của Mỹ",
+          "pos": "noun",
+          "definitionEn": "a very large city on the east coast of the US, known for its tall buildings"
+        },
+        {
+          "label": "LONDON",
+          "emojiSprite": "Art/Emoji/letters_london.png",
+          "vi": "London, thủ đô nước Anh",
+          "pos": "noun",
+          "definitionEn": "the capital city of England and of the United Kingdom"
+        },
+        {
+          "label": "TOKYO",
+          "emojiSprite": "Art/Emoji/letters_tokyo.png",
+          "vi": "Tokyo, thủ đô Nhật Bản",
+          "pos": "noun",
+          "definitionEn": "the capital city of Japan"
+        },
+        {
+          "label": "RIO",
+          "emojiSprite": "Art/Emoji/letters_rio.png",
+          "vi": "Rio de Janeiro, thành phố biển ở Brazil",
+          "pos": "noun",
+          "definitionEn": "short for Rio de Janeiro, a large city on the coast of Brazil"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_letters.png",
+      "frontImageSprite": "Art/Cards/card_front_letters_image.png",
+      "slotSprite": "Art/UI/sign_slot_letters.png"
+    },
+    {
+      "id": 1,
+      "nameEn": "PARCELS",
+      "nameVi": "bưu kiện",
+      "iconSprite": "Art/Emoji/topic_parcels.png",
+      "hue": 32,
+      "cardShape": "p",
+      "words": [
+        {
+          "label": "FRAGILE",
+          "emojiSprite": "Art/Emoji/parcels_fragile.png",
+          "vi": "dễ vỡ",
+          "pos": "adjective",
+          "definitionEn": "easy to break or damage, so it must be handled with care"
+        },
+        {
+          "label": "EXPRESS",
+          "emojiSprite": "Art/Emoji/parcels_express.png",
+          "vi": "hỏa tốc, chuyển phát nhanh",
+          "pos": "adjective",
+          "definitionEn": "very fast; an express service delivers things more quickly than a normal one"
+        },
+        {
+          "label": "THIS WAY",
+          "emojiSprite": "Art/Emoji/parcels_this_way.png",
+          "vi": "hướng này (mũi tên chỉ lên)",
+          "pos": "phrase",
+          "definitionEn": "a label meaning that a box must be kept with this side facing up"
+        },
+        {
+          "label": "GIFT",
+          "emojiSprite": "Art/Emoji/parcels_gift.png",
+          "vi": "quà tặng",
+          "pos": "noun",
+          "definitionEn": "something that you give to someone without asking for payment, for example on their birthday"
+        },
+        {
+          "label": "COLD",
+          "emojiSprite": "Art/Emoji/parcels_cold.png",
+          "vi": "lạnh, giữ lạnh",
+          "pos": "adjective",
+          "definitionEn": "having a low temperature; not warm or hot"
+        },
+        {
+          "label": "HEAVY",
+          "emojiSprite": "Art/Emoji/parcels_heavy.png",
+          "vi": "nặng",
+          "pos": "adjective",
+          "definitionEn": "weighing a lot, so that it is difficult to lift or carry"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_parcels.png",
+      "frontImageSprite": "Art/Cards/card_front_parcels_image.png",
+      "slotSprite": "Art/UI/sign_slot_parcels.png"
+    },
+    {
+      "id": 2,
+      "nameEn": "STAMPS",
+      "nameVi": "tem thư",
+      "iconSprite": "Art/Emoji/topic_stamps.png",
+      "hue": 0,
+      "cardShape": "s",
+      "words": [
+        {
+          "label": "DOG",
+          "emojiSprite": "Art/Emoji/stamps_dog.png",
+          "vi": "con chó",
+          "pos": "noun",
+          "definitionEn": "a common animal that is kept as a pet or used for guarding, and that barks"
+        },
+        {
+          "label": "CAT",
+          "emojiSprite": "Art/Emoji/stamps_cat.png",
+          "vi": "con mèo",
+          "pos": "noun",
+          "definitionEn": "a small furry animal that is kept as a pet and that purrs"
+        },
+        {
+          "label": "RABBIT",
+          "emojiSprite": "Art/Emoji/stamps_rabbit.png",
+          "vi": "con thỏ",
+          "pos": "noun",
+          "definitionEn": "a small animal with long ears and soft fur that lives in a hole in the ground"
+        },
+        {
+          "label": "FOX",
+          "emojiSprite": "Art/Emoji/stamps_fox.png",
+          "vi": "con cáo",
+          "pos": "noun",
+          "definitionEn": "a wild animal like a small dog, with red-brown fur and a thick tail"
+        },
+        {
+          "label": "PANDA",
+          "emojiSprite": "Art/Emoji/stamps_panda.png",
+          "vi": "gấu trúc",
+          "pos": "noun",
+          "definitionEn": "a large black and white animal from China that eats bamboo"
+        },
+        {
+          "label": "FROG",
+          "emojiSprite": "Art/Emoji/stamps_frog.png",
+          "vi": "con ếch",
+          "pos": "noun",
+          "definitionEn": "a small green animal with long back legs that lives near water and moves by jumping"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_stamps.png",
+      "frontImageSprite": "Art/Cards/card_front_stamps_image.png",
+      "slotSprite": "Art/UI/sign_slot_stamps.png"
+    },
+    {
+      "id": 3,
+      "nameEn": "POSTCARDS",
+      "nameVi": "bưu thiếp",
+      "iconSprite": "Art/Emoji/topic_postcards.png",
+      "hue": 175,
+      "cardShape": "c",
+      "words": [
+        {
+          "label": "BEACH",
+          "emojiSprite": "Art/Emoji/postcards_beach.png",
+          "vi": "bãi biển",
+          "pos": "noun",
+          "definitionEn": "an area of sand or small stones next to the sea"
+        },
+        {
+          "label": "ALPS",
+          "emojiSprite": "Art/Emoji/postcards_alps.png",
+          "vi": "dãy núi Alps",
+          "pos": "noun",
+          "definitionEn": "a very high mountain range in central Europe"
+        },
+        {
+          "label": "CITY",
+          "emojiSprite": "Art/Emoji/postcards_city.png",
+          "vi": "thành phố",
+          "pos": "noun",
+          "definitionEn": "a large and important town"
+        },
+        {
+          "label": "VOLCANO",
+          "emojiSprite": "Art/Emoji/postcards_volcano.png",
+          "vi": "núi lửa",
+          "pos": "noun",
+          "definitionEn": "a mountain with an opening at the top through which hot melted rock sometimes comes out"
+        },
+        {
+          "label": "ISLAND",
+          "emojiSprite": "Art/Emoji/postcards_island.png",
+          "vi": "hòn đảo",
+          "pos": "noun",
+          "definitionEn": "a piece of land that is completely surrounded by water"
+        },
+        {
+          "label": "MOON",
+          "emojiSprite": "Art/Emoji/postcards_moon.png",
+          "vi": "mặt trăng",
+          "pos": "noun",
+          "definitionEn": "the large round object that moves around the Earth and shines in the night sky"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_postcards.png",
+      "frontImageSprite": "Art/Cards/card_front_postcards_image.png",
+      "slotSprite": "Art/UI/sign_slot_postcards.png"
+    },
+    {
+      "id": 4,
+      "nameEn": "FLOWERS",
+      "nameVi": "hoa",
+      "iconSprite": "Art/Emoji/topic_flowers.png",
+      "hue": 320,
+      "cardShape": "f",
+      "words": [
+        {
+          "label": "ROSE",
+          "emojiSprite": "Art/Emoji/flowers_rose.png",
+          "vi": "hoa hồng",
+          "pos": "noun",
+          "definitionEn": "a flower with a sweet smell, often red, pink or white, that grows on a bush with sharp points"
+        },
+        {
+          "label": "SUN",
+          "emojiSprite": "Art/Emoji/flowers_sun.png",
+          "vi": "mặt trời (hoa hướng dương)",
+          "pos": "noun",
+          "definitionEn": "the star that gives us light and heat; here it stands for the sunflower, a tall plant with a big yellow flower"
+        },
+        {
+          "label": "TULIP",
+          "emojiSprite": "Art/Emoji/flowers_tulip.png",
+          "vi": "hoa tulip",
+          "pos": "noun",
+          "definitionEn": "a brightly coloured spring flower that is shaped like a cup"
+        },
+        {
+          "label": "DAISY",
+          "emojiSprite": "Art/Emoji/flowers_daisy.png",
+          "vi": "hoa cúc",
+          "pos": "noun",
+          "definitionEn": "a small flower with white petals and a yellow centre that grows in grass"
+        },
+        {
+          "label": "BOUQUET",
+          "emojiSprite": "Art/Emoji/flowers_bouquet.png",
+          "vi": "bó hoa",
+          "pos": "noun",
+          "definitionEn": "flowers that are tied together in an attractive way, usually to give to someone"
+        },
+        {
+          "label": "HIBISCUS",
+          "emojiSprite": "Art/Emoji/flowers_hibiscus.png",
+          "vi": "hoa dâm bụt",
+          "pos": "noun",
+          "definitionEn": "a tropical plant with large, brightly coloured flowers"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_flowers.png",
+      "frontImageSprite": "Art/Cards/card_front_flowers_image.png",
+      "slotSprite": "Art/UI/sign_slot_flowers.png"
+    },
+    {
+      "id": 5,
+      "nameEn": "SWEETS",
+      "nameVi": "đồ ngọt",
+      "iconSprite": "Art/Emoji/topic_sweets.png",
+      "hue": 280,
+      "cardShape": "f",
+      "words": [
+        {
+          "label": "DONUT",
+          "emojiSprite": "Art/Emoji/sweets_donut.png",
+          "vi": "bánh vòng",
+          "pos": "noun",
+          "definitionEn": "a small ring-shaped cake that is cooked in oil and usually covered with sugar"
+        },
+        {
+          "label": "COOKIE",
+          "emojiSprite": "Art/Emoji/sweets_cookie.png",
+          "vi": "bánh quy",
+          "pos": "noun",
+          "definitionEn": "a small, flat, sweet food that is baked and is usually crisp"
+        },
+        {
+          "label": "CUPCAKE",
+          "emojiSprite": "Art/Emoji/sweets_cupcake.png",
+          "vi": "bánh cupcake",
+          "pos": "noun",
+          "definitionEn": "a small cake baked in a paper cup, often with icing on top"
+        },
+        {
+          "label": "CHOCO",
+          "emojiSprite": "Art/Emoji/sweets_choco.png",
+          "vi": "sô-cô-la",
+          "pos": "noun",
+          "definitionEn": "short for chocolate, a sweet brown food made from cocoa and eaten as a bar or used in cakes"
+        },
+        {
+          "label": "CANDY",
+          "emojiSprite": "Art/Emoji/sweets_candy.png",
+          "vi": "kẹo",
+          "pos": "noun",
+          "definitionEn": "a small sweet piece of food made mainly from sugar"
+        },
+        {
+          "label": "CAKE",
+          "emojiSprite": "Art/Emoji/sweets_cake.png",
+          "vi": "bánh ngọt",
+          "pos": "noun",
+          "definitionEn": "a sweet food made by baking a mixture of flour, eggs, sugar and butter"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_sweets.png",
+      "frontImageSprite": "Art/Cards/card_front_sweets_image.png",
+      "slotSprite": "Art/UI/sign_slot_sweets.png"
+    },
+    {
+      "id": 6,
+      "nameEn": "TOYS",
+      "nameVi": "đồ chơi",
+      "iconSprite": "Art/Emoji/topic_toys.png",
+      "hue": 55,
+      "cardShape": "f",
+      "words": [
+        {
+          "label": "TRAIN",
+          "emojiSprite": "Art/Emoji/toys_train.png",
+          "vi": "tàu hỏa",
+          "pos": "noun",
+          "definitionEn": "a long vehicle that runs on rails and carries people or goods"
+        },
+        {
+          "label": "BALLOON",
+          "emojiSprite": "Art/Emoji/toys_balloon.png",
+          "vi": "bóng bay",
+          "pos": "noun",
+          "definitionEn": "a small rubber bag that you fill with air or gas, often used as a decoration"
+        },
+        {
+          "label": "DICE",
+          "emojiSprite": "Art/Emoji/toys_dice.png",
+          "vi": "xúc xắc",
+          "pos": "noun",
+          "definitionEn": "small cubes with a different number of spots on each side, used in games"
+        },
+        {
+          "label": "PUZZLE",
+          "emojiSprite": "Art/Emoji/toys_puzzle.png",
+          "vi": "trò xếp hình",
+          "pos": "noun",
+          "definitionEn": "a game or problem in which you have to put pieces together or find an answer"
+        },
+        {
+          "label": "CAR",
+          "emojiSprite": "Art/Emoji/toys_car.png",
+          "vi": "ô tô",
+          "pos": "noun",
+          "definitionEn": "a vehicle with an engine and four wheels that carries a few people along roads"
+        },
+        {
+          "label": "DRUM",
+          "emojiSprite": "Art/Emoji/toys_drum.png",
+          "vi": "cái trống",
+          "pos": "noun",
+          "definitionEn": "a musical instrument that you hit with sticks or your hands to make a sound"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_toys.png",
+      "frontImageSprite": "Art/Cards/card_front_toys_image.png",
+      "slotSprite": "Art/UI/sign_slot_toys.png"
+    },
+    {
+      "id": 7,
+      "nameEn": "BOOKS",
+      "nameVi": "sách",
+      "iconSprite": "Art/Emoji/topic_books.png",
+      "hue": 130,
+      "cardShape": "f",
+      "words": [
+        {
+          "label": "RED",
+          "emojiSprite": "Art/Emoji/books_red.png",
+          "vi": "màu đỏ",
+          "pos": "adjective",
+          "definitionEn": "having the colour of blood or of a ripe tomato"
+        },
+        {
+          "label": "GREEN",
+          "emojiSprite": "Art/Emoji/books_green.png",
+          "vi": "màu xanh lá",
+          "pos": "adjective",
+          "definitionEn": "having the colour of grass and of the leaves on trees"
+        },
+        {
+          "label": "BLUE",
+          "emojiSprite": "Art/Emoji/books_blue.png",
+          "vi": "màu xanh dương",
+          "pos": "adjective",
+          "definitionEn": "having the colour of the sky on a clear day"
+        },
+        {
+          "label": "ORANGE",
+          "emojiSprite": "Art/Emoji/books_orange.png",
+          "vi": "màu cam",
+          "pos": "adjective",
+          "definitionEn": "having the colour between red and yellow, like the fruit with the same name"
+        },
+        {
+          "label": "NOTE",
+          "emojiSprite": "Art/Emoji/books_note.png",
+          "vi": "sổ ghi chép",
+          "pos": "noun",
+          "definitionEn": "a short piece of writing that helps you remember something"
+        },
+        {
+          "label": "MARK",
+          "emojiSprite": "Art/Emoji/books_mark.png",
+          "vi": "dấu trang (bookmark)",
+          "pos": "noun",
+          "definitionEn": "here short for bookmark, a strip that you put in a book to show where you stopped reading"
+        }
+      ],
+      "frontSprite": "Art/Cards/card_front_books.png",
+      "frontImageSprite": "Art/Cards/card_front_books_image.png",
+      "slotSprite": "Art/UI/sign_slot_books.png"
+    }
+  ],
+  "characters": [
+    {
+      "id": 0,
+      "name": "postman",
+      "sprite": "Art/Characters/char_0_postman.png",
+      "vector": "Art/Characters/char_0_postman.svg"
+    },
+    {
+      "id": 1,
+      "name": "granny",
+      "sprite": "Art/Characters/char_1_granny.png",
+      "vector": "Art/Characters/char_1_granny.svg"
+    },
+    {
+      "id": 2,
+      "name": "cat",
+      "sprite": "Art/Characters/char_2_cat.png",
+      "vector": "Art/Characters/char_2_cat.svg"
+    },
+    {
+      "id": 3,
+      "name": "builder",
+      "sprite": "Art/Characters/char_3_builder.png",
+      "vector": "Art/Characters/char_3_builder.svg"
+    },
+    {
+      "id": 4,
+      "name": "girl",
+      "sprite": "Art/Characters/char_4_girl.png",
+      "vector": "Art/Characters/char_4_girl.svg"
+    },
+    {
+      "id": 5,
+      "name": "chef",
+      "sprite": "Art/Characters/char_5_chef.png",
+      "vector": "Art/Characters/char_5_chef.svg"
+    }
+  ]
+}

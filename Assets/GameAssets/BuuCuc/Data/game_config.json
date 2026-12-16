@@ -1,0 +1,108 @@
+{
+  "canvas": {
+    "width": 390,
+    "height": 780,
+    "backgroundColor": "#2b1a0e"
+  },
+  "card": {
+    "width": 66,
+    "height": 88,
+    "fontSizeByLabelLength": {
+      "<=5": 19,
+      "6-7": 15,
+      ">=8": 12
+    },
+    "dragStackOffsetY": 24
+  },
+  "layout": {
+    "tableauColumns": 5,
+    "tableauX": [
+      12,
+      87,
+      162,
+      237,
+      312
+    ],
+    "tableauTopY": 372,
+    "tableauMaxBottomY": 690,
+    "faceUpGap": 26,
+    "faceDownGap": 14,
+    "stock": {
+      "x": 312,
+      "y": 262
+    },
+    "waste": {
+      "x": 226,
+      "y": 262,
+      "fanOffsetX": -24,
+      "visibleCards": 3
+    },
+    "slots": {
+      "count": 3,
+      "x": [
+        12,
+        133,
+        254
+      ],
+      "y": 170,
+      "width": 112,
+      "height": 78
+    },
+    "characters": {
+      "size": 80,
+      "y": 62,
+      "xOffsetFromSlot": 16
+    },
+    "wall": {
+      "y": 0,
+      "height": 150
+    },
+    "counter": {
+      "y": 128,
+      "height": 34
+    },
+    "buttons": {
+      "undo": {
+        "x": 16,
+        "y": 706
+      },
+      "hint": {
+        "x": 92,
+        "y": 706
+      },
+      "dictionary": {
+        "x": 312,
+        "y": 706
+      },
+      "settings": {
+        "x": 338,
+        "y": 8,
+        "size": 44
+      }
+    }
+  },
+  "rules": {
+    "topicsPerLevel": "min(8, 2 + level)",
+    "cardsPerTopic": "3 + random(0 .. min(3, level))",
+    "tableauShare": 0.7,
+    "movesFormula": "ceil(totalCards * 2.4)",
+    "undoCharges": 5,
+    "hintCharges": 3,
+    "bonusMovesOnOutOfMoves": 15,
+    "imageThemeChance": 0.5,
+    "imageThemeAlwaysOnLevel1": true,
+    "stars": "3 stars if movesLeft >= totalCards*1.1, 2 if >= totalCards*0.5, else 1",
+    "moveCost": "placing a card/run = 1 move, drawing from stock = 1 move, recycling waste = free"
+  },
+  "palette": {
+    "wood": "#7c4d24",
+    "cream": "#fbf3df",
+    "text": "#4a3320",
+    "textBrown": "#5a3a1c",
+    "accentOrange": "#b3541e",
+    "signBorder": "#8a5a2c",
+    "signShadow": "#5c3a1a",
+    "success": "#3f9a3b",
+    "hintGlow": "#ffd400"
+  }
+}

@@ -1,0 +1,3 @@
+Emoji graphics in Art/Emoji and Art/Icons (icon_mailbox, icon_gear, ...) are Twemoji by Twitter, Inc / the Twemoji contributors,
+licensed under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution is required: keep this notice
+or credit "Twemoji (CC-BY 4.0)" in your game credits.

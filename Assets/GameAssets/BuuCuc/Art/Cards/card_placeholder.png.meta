@@ -1,0 +1,897 @@
+fileFormatVersion: 2
+guid: 6859ecfa4f3ff7e449baf3600fa689a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6165305279134433873
+    second: card_placeholder_0
+  - first:
+      213: 7054533169840184548
+    second: card_placeholder_1
+  - first:
+      213: -1921636899363607425
+    second: card_placeholder_2
+  - first:
+      213: 7646875169998684796
+    second: card_placeholder_3
+  - first:
+      213: 5524856822836149303
+    second: card_placeholder_4
+  - first:
+      213: 8632534111629144288
+    second: card_placeholder_5
+  - first:
+      213: -2431493802560901039
+    second: card_placeholder_6
+  - first:
+      213: 1699459856068432166
+    second: card_placeholder_7
+  - first:
+      213: 8732870152743452186
+    second: card_placeholder_8
+  - first:
+      213: -5887736177512127116
+    second: card_placeholder_9
+  - first:
+      213: 1062098170907248467
+    second: card_placeholder_10
+  - first:
+      213: 7898572543749439650
+    second: card_placeholder_11
+  - first:
+      213: 7496013727629322911
+    second: card_placeholder_12
+  - first:
+      213: 8883019645644093181
+    second: card_placeholder_13
+  - first:
+      213: 1610232900205254492
+    second: card_placeholder_14
+  - first:
+      213: 8077495185269711159
+    second: card_placeholder_15
+  - first:
+      213: -4618634582164281430
+    second: card_placeholder_16
+  - first:
+      213: -857693630070210926
+    second: card_placeholder_17
+  - first:
+      213: -9162904430032410375
+    second: card_placeholder_18
+  - first:
+      213: 4229599771998788603
+    second: card_placeholder_19
+  - first:
+      213: -7055366383233002574
+    second: card_placeholder_20
+  - first:
+      213: 1645789836059352396
+    second: card_placeholder_21
+  - first:
+      213: -5885013657542228924
+    second: card_placeholder_22
+  - first:
+      213: 6030626868684988713
+    second: card_placeholder_23
+  - first:
+      213: 7177699618007728396
+    second: card_placeholder_24
+  - first:
+      213: -5313700641776726692
+    second: card_placeholder_25
+  - first:
+      213: 572501537202225622
+    second: card_placeholder_26
+  - first:
+      213: 1532727883172009298
+    second: card_placeholder_27
+  - first:
+      213: 1333202170904481838
+    second: card_placeholder_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: card_placeholder_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 330
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadf959838f607aa0800000000000000
+      internalID: -6165305279134433873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 343
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecd88c9a8cb6e160800000000000000
+      internalID: 7054533169840184548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 343
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c262adb69f455e0800000000000000
+      internalID: -1921636899363607425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_3
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 343
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72c685c3782f1a60800000000000000
+      internalID: 7646875169998684796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_4
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 343
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cba08220c3cac40800000000000000
+      internalID: 5524856822836149303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_5
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 343
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0f813990cecc770800000000000000
+      internalID: 8632534111629144288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_6
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 334
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1503bc8e449914ed0800000000000000
+      internalID: -2431493802560901039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621def62cb1b59710800000000000000
+      internalID: 1699459856068432166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_8
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 298
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e72eb9223613970800000000000000
+      internalID: 8732870152743452186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4756c20242f8a4ea0800000000000000
+      internalID: -5887736177512127116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_10
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 258
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357c481c8a45dbe00800000000000000
+      internalID: 1062098170907248467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 212
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0c6de41ed5d9d60800000000000000
+      internalID: 7898572543749439650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 218
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a2cca05c0370860800000000000000
+      internalID: 7496013727629322911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6be6fad43d64b70800000000000000
+      internalID: 8883019645644093181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_14
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 178
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5791669a42b85610800000000000000
+      internalID: 1610232900205254492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 132
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731ede81317091070800000000000000
+      internalID: 8077495185269711159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_16
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 138
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa763ce615057efb0800000000000000
+      internalID: -4618634582164281430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 92
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ebc8d003cd814f0800000000000000
+      internalID: -857693630070210926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_18
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 98
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8a011d7f2d6d080800000000000000
+      internalID: -9162904430032410375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb9f00559e82ba30800000000000000
+      internalID: 4229599771998788603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_20
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 58
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b31a27c7ad461e90800000000000000
+      internalID: -7055366383233002574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d1449d22507d610800000000000000
+      internalID: 1645789836059352396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_22
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 17
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4448fd3324b345ea0800000000000000
+      internalID: -5885013657542228924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_23
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 0
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92125e87f2711b350800000000000000
+      internalID: 6030626868684988713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_24
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01cec306cf4c9360800000000000000
+      internalID: 7177699618007728396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_25
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 0
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d02246b61f146b0800000000000000
+      internalID: -5313700641776726692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_26
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 0
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1cd466d1fe1f700800000000000000
+      internalID: 572501537202225622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_27
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 0
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255ddc593e7554510800000000000000
+      internalID: 1532727883172009298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: card_placeholder_28
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 0
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e209a829f4c708210800000000000000
+      internalID: 1333202170904481838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      card_placeholder_0: -6165305279134433873
+      card_placeholder_1: 7054533169840184548
+      card_placeholder_10: 1062098170907248467
+      card_placeholder_11: 7898572543749439650
+      card_placeholder_12: 7496013727629322911
+      card_placeholder_13: 8883019645644093181
+      card_placeholder_14: 1610232900205254492
+      card_placeholder_15: 8077495185269711159
+      card_placeholder_16: -4618634582164281430
+      card_placeholder_17: -857693630070210926
+      card_placeholder_18: -9162904430032410375
+      card_placeholder_19: 4229599771998788603
+      card_placeholder_2: -1921636899363607425
+      card_placeholder_20: -7055366383233002574
+      card_placeholder_21: 1645789836059352396
+      card_placeholder_22: -5885013657542228924
+      card_placeholder_23: 6030626868684988713
+      card_placeholder_24: 7177699618007728396
+      card_placeholder_25: -5313700641776726692
+      card_placeholder_26: 572501537202225622
+      card_placeholder_27: 1532727883172009298
+      card_placeholder_28: 1333202170904481838
+      card_placeholder_3: 7646875169998684796
+      card_placeholder_4: 5524856822836149303
+      card_placeholder_5: 8632534111629144288
+      card_placeholder_6: -2431493802560901039
+      card_placeholder_7: 1699459856068432166
+      card_placeholder_8: 8732870152743452186
+      card_placeholder_9: -5887736177512127116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
